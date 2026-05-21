@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cristofer Ahumada Ramos | Portafolio</title>
+  <meta name="description" content="Portafolio profesional de Cristofer Ahumada Ramos, ingeniero en desarrollo de software.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header id="header" class="hero">
+    <div class="container header-content">
+      <div class="brand">
+        <h1><a href="#inicio" data-section="inicio">Cristofer Ahumada Ramos</a></h1>
+        <h2>Soy un apasionado de la tecnología enfocado en la <span>ingeniería de software</span> en la ciudad de Tijuana.</h2>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+      <nav id="navbar" class="navbar" aria-label="Navegación principal">
+        <ul>
+          <li><a class="nav-link active" href="#inicio" data-section="inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#about" data-section="about">Acerca de mí</a></li>
+          <li><a class="nav-link" href="#resume" data-section="resume">Curriculum</a></li>
+          <li><a class="nav-link" href="#services" data-section="services">Skills</a></li>
+          <li><a class="nav-link" href="#portfolio" data-section="portfolio">Portafolio</a></li>
+        </ul>
+      </nav>
+
+      <div class="quotes" aria-label="Frase destacada">
+        <p>“El desarrollo de software es el puente que conecta la imaginación con la realidad, convirtiendo ideas en funcionalidades tangibles”. <span>— Grady Booch</span></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="page-section about">
+      <div class="container">
+        <div class="section-title">
+          <h2>Acerca de mí</h2>
+          <p>Conociéndome un poco más</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="content-card main-card">
+            <h3>Ingeniero en Desarrollo de Software</h3>
+            <p class="lead">Como ingeniero de software, mis responsabilidades abarcan desde diseñar, desarrollar, probar, mantener y mejorar software. Mi objetivo principal es crear soluciones eficientes y confiables que satisfagan las necesidades de los usuarios y las empresas.</p>
+
+            <div class="info-grid">
+              <ul>
+                <li><strong>Nacimiento:</strong> <span>20/01/1998</span></li>
+                <li><strong>Celular:</strong> <span>+52 664 441-9276</span></li>
+                <li><strong>Ciudad:</strong> <span>Tijuana, B.C.</span></li>
+              </ul>
+              <ul>
+                <li><strong>Edad:</strong> <span>25</span></li>
+                <li><strong>Grado de estudios:</strong> <span>Ingeniería</span></li>
+                <li><strong>Correo:</strong> <span>cristoferramos123@gmail.com</span></li>
+                <li><strong>Freelance:</strong> <span>Disponible</span></li>
+              </ul>
+            </div>
+
+            <p>Soy un apasionado del desarrollo de software, con habilidades técnicas y creativas para construir aplicaciones informáticas funcionales e innovadoras. He participado en proyectos que me han permitido mejorar mis habilidades de programación, resolución de problemas y trabajo en equipo.</p>
+          </article>
+
+          <aside class="content-card contact-card">
+            <h3>Contacto</h3>
+            <div class="contact-box">
+              <span class="icon">✉</span>
+              <div>
+                <strong>Por correo</strong>
+                <p>contact@example.com</p>
+              </div>
+            </div>
+            <div class="contact-box">
+              <span class="icon">☎</span>
+              <div>
+                <strong>Por teléfono</strong>
+                <p>+1 5589 55488 55</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <form action="forms/contact.php" method="post" class="contact-form">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="Tu correo electrónico" required>
+          </div>
+          <input type="text" name="subject" placeholder="Asunto" required>
+          <textarea name="message" rows="5" placeholder="Mensaje" required></textarea>
+          <button type="submit">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="resume" class="page-section resume">
+      <div class="container">
+        <div class="section-title">
+          <h2>Curriculum</h2>
+          <p>Trayectoria profesional</p>
+        </div>
+
+        <div class="timeline-grid">
+          <div>
+            <h3 class="resume-title">Resumen</h3>
+            <article class="resume-item">
+              <h4>Cristofer Ahumada Ramos</h4>
+              <p><em>Ingeniero en desarrollo de software con enfoque en aplicaciones web, bases de datos y soluciones orientadas a usuarios reales.</em></p>
+              <ul>
+                <li>Tijuana, Baja California</li>
+                <li>+52 664 441-9276</li>
+                <li>cristoferramos123@gmail.com</li>
+              </ul>
+            </article>
+
+            <h3 class="resume-title">Educación</h3>
+            <article class="resume-item">
+              <h4>Ingeniería en Desarrollo de Software</h4>
+              <h5>Formación profesional</h5>
+              <p>Preparación enfocada en análisis, diseño, programación, bases de datos y desarrollo de soluciones tecnológicas.</p>
+            </article>
+          </div>
+
+          <div>
+            <h3 class="resume-title">Experiencia profesional</h3>
+            <article class="resume-item">
+              <h4>Desarrollador de software</h4>
+              <h5>Actualidad</h5>
+              <p><em>Desarrollo de soluciones web y mantenimiento de sistemas.</em></p>
+              <ul>
+                <li>Diseño y desarrollo de interfaces web.</li>
+                <li>Integración con bases de datos y lógica de negocio.</li>
+                <li>Mejora de procesos internos mediante herramientas digitales.</li>
+                <li>Corrección de errores, optimización y mantenimiento de código.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="page-section services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Habilidades</h2>
+          <p>Conocimientos adquiridos</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card"><span>HTML</span><h3>HTML5</h3><p>Estructura semántica para páginas y aplicaciones web.</p></article>
+          <article class="skill-card"><span>CSS</span><h3>CSS</h3><p>Diseño responsivo, estilos limpios y componentes visuales.</p></article>
+          <article class="skill-card"><span>JS</span><h3>JavaScript</h3><p>Interactividad, navegación dinámica y lógica del lado cliente.</p></article>
+          <article class="skill-card"><span>PHP</span><h3>PHP</h3><p>Desarrollo backend, formularios y conexión con bases de datos.</p></article>
+          <article class="skill-card"><span>PY</span><h3>Python</h3><p>Automatización, lógica de programación y análisis de datos.</p></article>
+          <article class="skill-card"><span>C#</span><h3>C#</h3><p>Programación orientada a objetos y aplicaciones empresariales.</p></article>
+          <article class="skill-card"><span>JAVA</span><h3>Java</h3><p>Desarrollo estructurado y soluciones multiplataforma.</p></article>
+          <article class="skill-card"><span>SQL</span><h3>SQL</h3><p>Consultas, administración y modelado de bases de datos.</p></article>
+          <article class="skill-card"><span>NG</span><h3>Angular</h3><p>Componentes, vistas dinámicas y aplicaciones front-end.</p></article>
+          <article class="skill-card"><span>ION</span><h3>Ionic</h3><p>Aplicaciones híbridas y desarrollo móvil.</p></article>
+          <article class="skill-card"><span>NODE</span><h3>Node.js</h3><p>Servicios backend y APIs con JavaScript.</p></article>
+          <article class="skill-card"><span>DJ</span><h3>Django</h3><p>Framework web para aplicaciones robustas con Python.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="page-section portfolio">
+      <div class="container">
+        <div class="section-title">
+          <h2>Portafolio</h2>
+          <p>Mis trabajos</p>
+        </div>
+
+        <div class="portfolio-filters" role="group" aria-label="Filtros de portafolio">
+          <button class="filter-btn active" type="button" data-filter="all">Todos</button>
+          <button class="filter-btn" type="button" data-filter="app">App</button>
+          <button class="filter-btn" type="button" data-filter="card">Card</button>
+          <button class="filter-btn" type="button" data-filter="web">Web</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-item" data-category="app"><img src="assets/img/portfolio/portfolio-1.jpg" alt="Proyecto App 1"><div><h3>App 1</h3><p>Aplicación</p></div></article>
+          <article class="portfolio-item" data-category="web"><img src="assets/img/portfolio/portfolio-2.jpg" alt="Proyecto Web 1"><div><h3>Web 1</h3><p>Sitio web</p></div></article>
+          <article class="portfolio-item" data-category="app"><img src="assets/img/portfolio/portfolio-3.jpg" alt="Proyecto App 2"><div><h3>App 2</h3><p>Aplicación</p></div></article>
+          <article class="portfolio-item" data-category="card"><img src="assets/img/portfolio/portfolio-4.jpg" alt="Proyecto Card 1"><div><h3>Card 1</h3><p>Diseño</p></div></article>
+          <article class="portfolio-item" data-category="web"><img src="assets/img/portfolio/portfolio-5.jpg" alt="Proyecto Web 2"><div><h3>Web 2</h3><p>Sitio web</p></div></article>
+          <article class="portfolio-item" data-category="app"><img src="assets/img/portfolio/portfolio-6.jpg" alt="Proyecto App 3"><div><h3>App 3</h3><p>Aplicación</p></div></article>
+          <article class="portfolio-item" data-category="card"><img src="assets/img/portfolio/portfolio-7.jpg" alt="Proyecto Card 2"><div><h3>Card 2</h3><p>Diseño</p></div></article>
+          <article class="portfolio-item" data-category="card"><img src="assets/img/portfolio/portfolio-8.jpg" alt="Proyecto Card 3"><div><h3>Card 3</h3><p>Diseño</p></div></article>
+          <article class="portfolio-item" data-category="web"><img src="assets/img/portfolio/portfolio-9.jpg" alt="Proyecto Web 3"><div><h3>Web 3</h3><p>Sitio web</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="image-modal" id="imageModal" aria-hidden="true">
+    <button type="button" class="modal-close" aria-label="Cerrar imagen">×</button>
+    <img src="" alt="Vista ampliada del proyecto">
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
